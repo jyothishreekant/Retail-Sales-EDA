@@ -45,6 +45,14 @@ The analysis uses two retail CSV files:
 - Examined returns and cancelled transactions.
 - Created visualizations to communicate business insights.
 
+## Dataset Source
+
+Dataset: Online Retail Sales
+
+Source: Kaggle
+
+Dataset Link: [https://www.kaggle.com/datasets/adsamardeep/retail-sales]
+
 ## Project Files
 - `Retail_Sales_EDA.ipynb` – Complete Python analysis and visualizations.
 
